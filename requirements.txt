@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+cryptography
+qrcode[pil]
+pydantic
+python-dotenv
