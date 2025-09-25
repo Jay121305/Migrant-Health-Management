@@ -6,9 +6,8 @@ SECRET_KEY = Fernet.generate_key()
 fernet = Fernet(SECRET_KEY)
 
 
-def generate_thuid():
-    return "THUID-" + uuid.uuid4().hex[:10]
-
+def generate_thuid() -> str:
+    return "THUID-" + str(uuid.uuid4())[:8]
 
 def encrypt_capsule(data: str) -> str:
     return fernet.encrypt(data.encode()).decode()
